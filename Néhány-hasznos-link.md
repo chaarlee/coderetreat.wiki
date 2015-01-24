@@ -1,0 +1,4 @@
+- http://nodejs.org
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array
+- http://en.wikipedia.org/wiki/Conway's_Game_of_Life
+- http://jasmine.github.io/2.1/introduction.html
